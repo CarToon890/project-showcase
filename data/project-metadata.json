@@ -3,10 +3,10 @@
     {
       "name": "MediaStudio",
       "commit": {
-        "date": "2026-11-06T22:37:13Z",
-        "message": "Release MediaStudio v1.1.3",
-        "sha": "9c9615c80ccd5e7ff621ed08ea79ed978eb51179",
-        "url": "https://github.com/CarToon890/MediaStudio/commit/9c9615c80ccd5e7ff621ed08ea79ed978eb51179"
+        "date": "2026-11-29T17:31:15Z",
+        "message": "docs: add v1.2.0 release notes",
+        "sha": "c97e9c4e7f00a8020ebc2418caf06fa3dbd386a1",
+        "url": "https://github.com/CarToon890/MediaStudio/commit/c97e9c4e7f00a8020ebc2418caf06fa3dbd386a1"
       },
       "status": {
         "state": "none",
