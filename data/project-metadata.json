@@ -48,14 +48,8 @@
         "url": "https://github.com/CarToon890/tileai-project/commit/8f88ceaae34d1036b51aac4b0f852f1b8e4beabd"
       },
       "status": {
-        "state": "success",
-        "contexts": [
-          {
-            "name": "Vercel",
-            "state": "success",
-            "url": "https://vercel.com/surachat18525-3005s-projects/tileai-project/B4MXFpBVvHRFDBQiVjD4izT9rJGo"
-          }
-        ]
+        "state": "none",
+        "contexts": []
       }
     },
     {
