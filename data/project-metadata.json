@@ -3,10 +3,10 @@
     {
       "name": "MediaStudio",
       "commit": {
-        "date": "2026-11-29T17:57:20Z",
-        "message": "docs: update release notes for v1.2.1",
-        "sha": "60806681a0d12171f585f847afd4c1ef75444f66",
-        "url": "https://github.com/CarToon890/MediaStudio/commit/60806681a0d12171f585f847afd4c1ef75444f66"
+        "date": "2026-12-16T19:45:59Z",
+        "message": "Merge pull request #3 from CarToon890/claude/project-thread-p1anxg",
+        "sha": "acd7dd0b7cc04b635284371cb1eb140f7d552b25",
+        "url": "https://github.com/CarToon890/MediaStudio/commit/acd7dd0b7cc04b635284371cb1eb140f7d552b25"
       },
       "status": {
         "state": "none",
