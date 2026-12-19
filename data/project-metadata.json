@@ -16,10 +16,10 @@
     {
       "name": "dropscan-project",
       "commit": {
-        "date": "2026-11-12T22:49:59Z",
-        "message": "docs: record public readiness audit results",
-        "sha": "1d8ab12c48be62468e9c744e2137bb7464df4670",
-        "url": "https://github.com/CarToon890/dropscan-project/commit/1d8ab12c48be62468e9c744e2137bb7464df4670"
+        "date": "2026-12-19T02:25:17Z",
+        "message": "docs: update QRCoder version to 1.8.1",
+        "sha": "6223fb5bb9eb36b63b1e13ef0d0b65c3145755e4",
+        "url": "https://github.com/CarToon890/dropscan-project/commit/6223fb5bb9eb36b63b1e13ef0d0b65c3145755e4"
       },
       "status": {
         "state": "none",
