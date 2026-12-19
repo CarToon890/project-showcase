@@ -16,10 +16,10 @@
     {
       "name": "dropscan-project",
       "commit": {
-        "date": "2026-12-19T02:25:17Z",
-        "message": "docs: update QRCoder version to 1.8.1",
-        "sha": "6223fb5bb9eb36b63b1e13ef0d0b65c3145755e4",
-        "url": "https://github.com/CarToon890/dropscan-project/commit/6223fb5bb9eb36b63b1e13ef0d0b65c3145755e4"
+        "date": "2026-12-19T21:38:00Z",
+        "message": "Merge pull request #9 from CarToon890/feature/download-notification",
+        "sha": "767612104c19dacf1b3354a6fc4b7014e56d81be",
+        "url": "https://github.com/CarToon890/dropscan-project/commit/767612104c19dacf1b3354a6fc4b7014e56d81be"
       },
       "status": {
         "state": "none",
