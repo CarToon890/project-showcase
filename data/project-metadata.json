@@ -16,10 +16,10 @@
     {
       "name": "dropscan-project",
       "commit": {
-        "date": "2026-12-19T21:38:00Z",
-        "message": "Merge pull request #9 from CarToon890/feature/download-notification",
-        "sha": "767612104c19dacf1b3354a6fc4b7014e56d81be",
-        "url": "https://github.com/CarToon890/dropscan-project/commit/767612104c19dacf1b3354a6fc4b7014e56d81be"
+        "date": "2026-12-20T18:59:10Z",
+        "message": "Set the app version to 1.0.0",
+        "sha": "06c811bdfc71029ed21eaa85a44e6f2e1621ee9a",
+        "url": "https://github.com/CarToon890/dropscan-project/commit/06c811bdfc71029ed21eaa85a44e6f2e1621ee9a"
       },
       "status": {
         "state": "none",
